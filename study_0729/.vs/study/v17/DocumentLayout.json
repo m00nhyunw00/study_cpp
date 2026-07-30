@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\workspace\\study\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{352BF57C-F753-49F4-88DD-8DEEE9792C27}|study\\study.vcxproj|C:\\workspace\\study\\study\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{352BF57C-F753-49F4-88DD-8DEEE9792C27}|study\\study.vcxproj|solutionrelative:study\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352BF57C-F753-49F4-88DD-8DEEE9792C27}|study\\study.vcxproj|C:\\workspace\\study\\study\\Stl.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{352BF57C-F753-49F4-88DD-8DEEE9792C27}|study\\study.vcxproj|solutionrelative:study\\Stl.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352BF57C-F753-49F4-88DD-8DEEE9792C27}|study\\study.vcxproj|C:\\workspace\\study\\study\\stl.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{352BF57C-F753-49F4-88DD-8DEEE9792C27}|study\\study.vcxproj|solutionrelative:study\\stl.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 256,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Stl.cpp",
+              "DocumentMoniker": "C:\\workspace\\study\\study\\Stl.cpp",
+              "RelativeDocumentMoniker": "study\\Stl.cpp",
+              "ToolTip": "C:\\workspace\\study\\study\\Stl.cpp",
+              "RelativeToolTip": "study\\Stl.cpp",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAewAcBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-29T01:38:29.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Stl.h",
+              "DocumentMoniker": "C:\\workspace\\study\\study\\Stl.h",
+              "RelativeDocumentMoniker": "study\\Stl.h",
+              "ToolTip": "C:\\workspace\\study\\study\\Stl.h",
+              "RelativeToolTip": "study\\Stl.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-29T01:38:23.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\workspace\\study\\study\\main.cpp",
+              "RelativeDocumentMoniker": "study\\main.cpp",
+              "ToolTip": "C:\\workspace\\study\\study\\main.cpp",
+              "RelativeToolTip": "study\\main.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-29T00:07:02.455Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

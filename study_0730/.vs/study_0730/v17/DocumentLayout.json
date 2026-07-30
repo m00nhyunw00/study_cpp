@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\workspace\\GitHub\\study_cpp\\study_0730\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA513814-BB91-4B3B-BE23-4FC1031BF802}|study_0730\\study_0730.vcxproj|C:\\workspace\\GitHub\\study_cpp\\study_0730\\study_0730\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AA513814-BB91-4B3B-BE23-4FC1031BF802}|study_0730\\study_0730.vcxproj|solutionrelative:study_0730\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 256,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\workspace\\GitHub\\study_cpp\\study_0730\\study_0730\\main.cpp",
+              "RelativeDocumentMoniker": "study_0730\\main.cpp",
+              "ToolTip": "C:\\workspace\\GitHub\\study_cpp\\study_0730\\study_0730\\main.cpp",
+              "RelativeToolTip": "study_0730\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-30T00:14:05.544Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
